@@ -1,0 +1,20 @@
+[
+  {
+    "id": "bcc3d112-a8fb-4b91-807f-a56b81310a93",
+    "firstname": "Abdulloh",
+    "lastName": "Azizov",
+    "age": 17,
+    "role": "admin",
+    "username": "Abdulloh_01",
+    "password": "$2a$08$w1ntSFInJa.AANFyyo1eteAr7Qj2Hv/ZNjIonXMRUgN3iXTNTV/S6"
+  },
+  {
+    "id": "d5718fd1-8b7a-477e-aca7-97f0ac04d520",
+    "firstname": "John",
+    "lastName": "Doe",
+    "age": 21,
+    "role": "employee",
+    "username": "john",
+    "password": "$2a$08$w1ntSFInJa.AANFyyo1eteAr7Qj2Hv/ZNjIonXMRUgN3iXTNTV/S6"
+  }
+]
